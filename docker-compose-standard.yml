@@ -72,23 +72,6 @@ services:
         networks:
             - code-network
         restart: always
-    cobrowse:
-        build: ./Dockerfiles/cobrowse
-        image: remdex/livehelperchat-cobrowse:latest
-        ulimits:
-          nofile:
-            soft: 65535
-            hard: 65535
-        logging:
-            driver: json-file
-            options:
-                max-size: "50m"
-                max-file: "5"
-        ports:
-          - 127.0.0.1:31130:31130
-        networks:
-            - code-network
-        restart: always
     php-resque:
         build:
             context: ./Dockerfiles/php

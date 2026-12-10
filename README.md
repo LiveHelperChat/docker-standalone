@@ -4,7 +4,6 @@ This is dockerized version of Live Helper Chat. It includes these images
 
 * `web` - nginx service
 * `php` - php-fpm service
-* `cobrowse` - cobrowsing running NodeJS service
 * `php-cronjob` - cronjobs running service
 * `php-resque` - php-resque worker running service
 * `nodejshelper` - NodeJS Helper NodeJS running service
@@ -388,9 +387,6 @@ cd /code && php cron.php -s site_admin -c cron/util/clear_cache
 
 ## After install todo
 
-* Go to `Settings -> Live help confgiuration -> Chat configuration -> Screen sharing` and
-    * Check `NodeJs support enabled`
-    * In `socket.io path, optional` enter `/wsnodejs/socket.io`
 * Go to `Settings -> Live help confgiuration -> Chat configuration -> Online tracking` and
     * Check `Cleanup should be done only using cronjob.`
     * Check `Footprint updates should be processed in the background. Make sure you are running workflow background cronjob.`
