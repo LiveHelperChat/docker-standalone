@@ -165,7 +165,6 @@ services:
       # Optional tunables, see the GO WEBSOCKET SERVER SETTINGS section of .env.default.
       ORIGINS: "${ORIGINS:-*:*}"
       STRICT_CHANNEL_BINDING: "${STRICT_CHANNEL_BINDING:-true}"
-      RESTRICT_CLIENT_PUBLISH: "${RESTRICT_CLIENT_PUBLISH:-false}"
       SOCKET_SEND_BUFFER: "${SOCKET_SEND_BUFFER:-256}"
     depends_on:
       redis:
